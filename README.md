@@ -46,21 +46,21 @@ Four simulated phosphene representations generated using the DynaPhos framework.
 
 ### Requirements
 
-- Python
+- Python 3.9+
 - DynaPhos
-- Required Python dependencies
+- Jupyter Notebook or VS Code with Jupyter support
 
 ### Setup
 
-Install DynaPhos:
+Install the required packages:
 
 ```bash
-pip install dynaphos
+pip install dynaphos numpy opencv-python matplotlib torch pyyaml
 ```
 
 Clone this project and open `cortical_vision_simulator.ipynb` in Jupyter Notebook or VS Code.
 
-Ensure the DynaPhos configuration file (`config/params.yaml`) is accessible at the path specified in the notebook.
+The notebook uses the configuration file at `config/params.yaml`. Make sure the notebook's working directory is set to the project root before running it, and update any relative paths accordingly.
 
 Run the notebook sequentially from beginning to end to reproduce the simulations and visual outputs.
 
@@ -80,4 +80,4 @@ van der Grinten, M., et al. (2024). *Towards biologically plausible phosphene si
 
 [https://doi.org/10.7554/eLife.85812](https://doi.org/10.7554/eLife.85812)
 
-Original DynaPhos repository: https://github.com/neuralcodinglab/dynaphos/
+Original DynaPhos repository: [https://github.com/neuralcodinglab/dynaphos/](https://github.com/neuralcodinglab/dynaphos/)
